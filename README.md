@@ -1,5 +1,5 @@
-<H3>Name:   DURAIARASAN M </H3>
-<H3>Register No. 212224230071 </H3>
+<H3>Name:   Akbar I</H3>
+<H3>Register No. 212224230014 </H3>
 <H3>Date: 21/11/26</H3>
 <H3>EXPERIMENT 2</H3>
 
